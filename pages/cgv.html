@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conditions Générales de Vente — RETEX360</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --red-600: #dc2626;
+      --red-700: #b91c1c;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-500: #64748b;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-800: #1e293b;
+      --slate-900: #0f172a;
+      --slate-950: #020617;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--slate-950);
+      color: var(--slate-300);
+      line-height: 1.7;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 1rem 2rem;
+      background: rgba(2, 6, 23, 0.9);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo span { color: var(--red-600); }
+
+    .back-link {
+      color: var(--slate-400);
+      text-decoration: none;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover { color: white; }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 8rem 2rem 4rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: white;
+      margin-bottom: 0.5rem;
+    }
+
+    .last-update {
+      color: var(--slate-500);
+      font-size: 0.9rem;
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: white;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--slate-800);
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--slate-200);
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p { margin-bottom: 1rem; }
+
+    ul, ol {
+      margin-bottom: 1rem;
+      padding-left: 1.5rem;
+    }
+
+    li { margin-bottom: 0.5rem; }
+
+    a { color: var(--red-600); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: rgba(220, 38, 38, 0.1);
+      border: 1px solid rgba(220, 38, 38, 0.2);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--slate-200); }
+
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    .pricing-table th,
+    .pricing-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--slate-800);
+    }
+
+    .pricing-table th {
+      background: var(--slate-900);
+      color: var(--slate-200);
+      font-weight: 600;
+    }
+
+    .pricing-table td {
+      color: var(--slate-300);
+    }
+
+    .pricing-table tr:hover td {
+      background: var(--slate-900);
+    }
+
+    .price {
+      font-weight: 700;
+      color: white;
+      font-size: 1.1rem;
+    }
+
+    .placeholder {
+      background: var(--slate-800);
+      color: var(--red-600);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.85rem;
+    }
+
+    .info-box {
+      background: rgba(59, 130, 246, 0.1);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .info-box p { margin: 0; color: var(--slate-200); }
+
+    footer {
+      border-top: 1px solid var(--slate-800);
+      padding: 2rem;
+      text-align: center;
+      color: var(--slate-600);
+      font-size: 0.85rem;
+      margin-top: 4rem;
+    }
+
+    footer a { color: var(--slate-500); }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 2rem; }
+      .pricing-table { font-size: 0.8rem; }
+      .pricing-table th, .pricing-table td { padding: 0.75rem 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <a href="/" class="logo">RETEX<span>360</span></a>
+      <a href="/" class="back-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" /></svg>
+        Retour à l'accueil
+      </a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Conditions Générales de Vente</h1>
+    <p class="last-update">Dernière mise à jour : Février 2025</p>
+
+    <div class="highlight-box">
+      <p><strong>Champ d'application :</strong> Les présentes CGV s'appliquent à toute souscription d'abonnement au service RETEX360 par un Service Départemental d'Incendie et de Secours (SDIS) ou établissement public assimilé.</p>
+    </div>
+
+    <h2>Article 1 — Identification du Prestataire</h2>
+    
+    <p>Le service RETEX360 est édité et commercialisé par :</p>
+    <p>
+      <span class="placeholder">[NOM_ENTREPRISE]</span><br>
+      <span class="placeholder">[FORME_JURIDIQUE]</span><br>
+      SIRET : <span class="placeholder">[NUMERO_SIRET]</span><br>
+      Siège social : <span class="placeholder">[ADRESSE_COMPLETE]</span><br>
+      Email : <span class="placeholder">[EMAIL_COMMERCIAL]</span><br>
+      Téléphone : <span class="placeholder">[TELEPHONE]</span>
+    </p>
+    
+    <p>Ci-après désigné « le Prestataire ».</p>
+
+    <h2>Article 2 — Définitions</h2>
+    
+    <ul>
+      <li><strong>« Client »</strong> : le SDIS ou l'établissement public souscrivant un abonnement</li>
+      <li><strong>« Service »</strong> : la plateforme RETEX360 et l'ensemble de ses fonctionnalités</li>
+      <li><strong>« Abonnement »</strong> : le contrat de souscription au Service</li>
+      <li><strong>« Utilisateur »</strong> : toute personne physique autorisée par le Client à utiliser le Service</li>
+      <li><strong>« Contrat »</strong> : l'ensemble formé par le devis/bon de commande accepté et les présentes CGV</li>
+    </ul>
+
+    <h2>Article 3 — Objet</h2>
+    
+    <p>Les présentes CGV ont pour objet de définir les conditions dans lesquelles le Prestataire fournit au Client l'accès au Service RETEX360, plateforme collaborative de retours d'expérience opérationnels.</p>
+    
+    <p>Le Service comprend :</p>
+    <ul>
+      <li>L'accès à la plateforme web RETEX360</li>
+      <li>La création et la gestion des comptes utilisateurs</li>
+      <li>Le stockage sécurisé des données</li>
+      <li>Les mises à jour et évolutions du Service</li>
+      <li>Le support technique selon la formule souscrite</li>
+    </ul>
+
+    <h2>Article 4 — Tarification</h2>
+    
+    <h3>4.1 Grille tarifaire</h3>
+    
+    <table class="pricing-table">
+      <thead>
+        <tr>
+          <th>Formule</th>
+          <th>Fonctionnalités</th>
+          <th>Prix annuel HT</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Essentiel</strong></td>
+          <td>
+            RETEX internes illimités<br>
+            Workflow 3 niveaux DGSCGC<br>
+            Export PDF<br>
+            Jusqu'à 20 utilisateurs
+          </td>
+          <td><span class="price">2 500 €</span></td>
+        </tr>
+        <tr>
+          <td><strong>Réseau</strong></td>
+          <td>
+            Tout Essentiel inclus<br>
+            Accès aux RETEX mutualisés<br>
+            Recherche IA avancée<br>
+            Utilisateurs illimités<br>
+            Support prioritaire
+          </td>
+          <td><span class="price">5 000 €</span></td>
+        </tr>
+        <tr>
+          <td><strong>Premium</strong></td>
+          <td>
+            Tout Réseau inclus<br>
+            Tableaux de bord avancés<br>
+            API d'intégration<br>
+            Formation sur site (1 jour)<br>
+            SLA 99.9% garanti
+          </td>
+          <td><span class="price">8 000 €</span></td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <p>Les tarifs sont exprimés en euros hors taxes. La TVA applicable sera ajoutée au taux en vigueur (20% au jour de l'édition des présentes CGV).</p>
+
+    <h3>4.2 Options et prestations complémentaires</h3>
+    <ul>
+      <li>Formation complémentaire sur site : 800 € HT / jour</li>
+      <li>Formation en visioconférence : 400 € HT / demi-journée</li>
+      <li>Développement spécifique : sur devis</li>
+      <li>Migration de données existantes : sur devis</li>
+    </ul>
+
+    <h3>4.3 Révision des tarifs</h3>
+    <p>Les tarifs peuvent être révisés annuellement. Le Client sera informé de toute modification tarifaire au moins 3 mois avant le renouvellement de son abonnement.</p>
+
+    <h2>Article 5 — Commande et contractualisation</h2>
+    
+    <h3>5.1 Processus de commande</h3>
+    <ol>
+      <li>Demande de devis par le Client</li>
+      <li>Émission du devis par le Prestataire (validité : 60 jours)</li>
+      <li>Acceptation du devis et émission du bon de commande par le Client</li>
+      <li>Confirmation de commande et activation du Service par le Prestataire</li>
+    </ol>
+    
+    <h3>5.2 Formalisation</h3>
+    <p>Le Contrat est formé par l'acceptation du devis matérialisée par :</p>
+    <ul>
+      <li>La signature du devis par le représentant habilité du Client, ou</li>
+      <li>L'émission d'un bon de commande faisant référence au devis</li>
+    </ul>
+
+    <div class="info-box">
+      <p><strong>Marchés publics :</strong> Le Prestataire accepte les bons de commande émis dans le cadre des procédures de marchés publics. Les présentes CGV s'appliquent sauf dispositions contraires du CCAP du marché.</p>
+    </div>
+
+    <h2>Article 6 — Facturation et paiement</h2>
+    
+    <h3>6.1 Facturation</h3>
+    <p>L'abonnement est facturé annuellement, à la date anniversaire du Contrat. La première facture est émise à l'activation du Service.</p>
+    
+    <h3>6.2 Modalités de paiement</h3>
+    <p>Le paiement s'effectue par virement bancaire ou par mandat administratif dans un délai de 30 jours à compter de la réception de la facture, conformément aux règles applicables aux établissements publics.</p>
+    
+    <p>Coordonnées bancaires :</p>
+    <p>
+      Titulaire : <span class="placeholder">[NOM_ENTREPRISE]</span><br>
+      IBAN : <span class="placeholder">[IBAN]</span><br>
+      BIC : <span class="placeholder">[BIC]</span>
+    </p>
+    
+    <h3>6.3 Retard de paiement</h3>
+    <p>En cas de retard de paiement, et conformément à l'article L.441-10 du Code de commerce :</p>
+    <ul>
+      <li>Des pénalités de retard seront appliquées au taux de la BCE majoré de 10 points</li>
+      <li>Une indemnité forfaitaire de 40 € pour frais de recouvrement sera due</li>
+    </ul>
+    
+    <p>Le Prestataire se réserve le droit de suspendre l'accès au Service en cas de non-paiement 60 jours après l'échéance.</p>
+
+    <h2>Article 7 — Durée et renouvellement</h2>
+    
+    <h3>7.1 Durée initiale</h3>
+    <p>L'abonnement est souscrit pour une durée initiale d'un (1) an à compter de l'activation du Service.</p>
+    
+    <h3>7.2 Renouvellement</h3>
+    <p>L'abonnement est renouvelé tacitement pour des périodes successives d'un (1) an, sauf dénonciation par l'une des parties notifiée par lettre recommandée avec accusé de réception au moins trois (3) mois avant l'échéance.</p>
+    
+    <h3>7.3 Période d'essai</h3>
+    <p>Une période d'essai gratuite de 30 jours peut être accordée sur demande. Durant cette période, le Client peut résilier sans frais ni justification.</p>
+
+    <h2>Article 8 — Obligations du Prestataire</h2>
+    
+    <p>Le Prestataire s'engage à :</p>
+    <ul>
+      <li>Fournir un Service conforme aux spécifications décrites</li>
+      <li>Assurer la disponibilité du Service (objectif : 99.5% hors maintenance programmée)</li>
+      <li>Mettre en œuvre les mesures de sécurité appropriées</li>
+      <li>Effectuer des sauvegardes régulières des données</li>
+      <li>Assurer le support technique selon la formule souscrite</li>
+      <li>Informer le Client des maintenances programmées avec un préavis de 48h</li>
+      <li>Respecter la réglementation sur la protection des données personnelles</li>
+    </ul>
+
+    <h2>Article 9 — Obligations du Client</h2>
+    
+    <p>Le Client s'engage à :</p>
+    <ul>
+      <li>Désigner un administrateur référent pour la gestion du compte</li>
+      <li>Fournir des informations exactes et à jour</li>
+      <li>Respecter les <a href="/cgu">Conditions Générales d'Utilisation</a></li>
+      <li>Informer ses utilisateurs des règles d'utilisation du Service</li>
+      <li>Payer les factures dans les délais convenus</li>
+      <li>Ne pas tenter de contourner les mesures de sécurité du Service</li>
+    </ul>
+
+    <h2>Article 10 — Support technique</h2>
+    
+    <h3>10.1 Niveaux de support</h3>
+    <table class="pricing-table">
+      <thead>
+        <tr>
+          <th>Formule</th>
+          <th>Canal</th>
+          <th>Horaires</th>
+          <th>Délai de réponse</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Essentiel</td>
+          <td>Email</td>
+          <td>Jours ouvrés</td>
+          <td>48h ouvrées</td>
+        </tr>
+        <tr>
+          <td>Réseau</td>
+          <td>Email + Téléphone</td>
+          <td>Jours ouvrés</td>
+          <td>24h ouvrées</td>
+        </tr>
+        <tr>
+          <td>Premium</td>
+          <td>Email + Téléphone + Visio</td>
+          <td>7j/7</td>
+          <td>4h (incidents critiques)</td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <h3>10.2 Contact support</h3>
+    <p>
+      Email : <span class="placeholder">[EMAIL_SUPPORT]</span><br>
+      Téléphone (Réseau/Premium) : <span class="placeholder">[TELEPHONE_SUPPORT]</span>
+    </p>
+
+    <h2>Article 11 — Propriété intellectuelle</h2>
+    
+    <p>Le Prestataire reste propriétaire exclusif du Service, de son code source, de sa documentation et de tous les éléments qui le composent.</p>
+    
+    <p>Le Client bénéficie d'un droit d'usage non exclusif et non transférable pour la durée de l'abonnement.</p>
+    
+    <p>Les données et contenus créés par le Client restent sa propriété. Le Prestataire s'interdit toute utilisation de ces données en dehors du cadre du Service.</p>
+
+    <h2>Article 12 — Protection des données</h2>
+    
+    <p>Le Prestataire agit en qualité de sous-traitant au sens du RGPD pour les données personnelles traitées pour le compte du Client.</p>
+    
+    <p>Le Prestataire s'engage à :</p>
+    <ul>
+      <li>Traiter les données uniquement sur instructions documentées du Client</li>
+      <li>Assurer la confidentialité des données</li>
+      <li>Mettre en œuvre les mesures de sécurité appropriées</li>
+      <li>Ne pas transférer les données hors UE sans garanties appropriées</li>
+      <li>Assister le Client pour répondre aux demandes des personnes concernées</li>
+      <li>Supprimer ou restituer les données à la fin du Contrat</li>
+    </ul>
+    
+    <p>Les détails du traitement sont précisés dans la <a href="/confidentialite">Politique de Confidentialité</a>.</p>
+
+    <h2>Article 13 — Responsabilité</h2>
+    
+    <h3>13.1 Limitation de responsabilité</h3>
+    <p>La responsabilité du Prestataire est limitée aux dommages directs et prévisibles. En tout état de cause, la responsabilité totale du Prestataire ne pourra excéder le montant de l'abonnement annuel payé par le Client.</p>
+    
+    <h3>13.2 Exclusions</h3>
+    <p>Le Prestataire ne pourra être tenu responsable :</p>
+    <ul>
+      <li>Des dommages indirects ou immatériels</li>
+      <li>Des contenus publiés par les utilisateurs du Client</li>
+      <li>Des interruptions dues à des causes extérieures (force majeure, fournisseurs tiers)</li>
+      <li>De l'utilisation non conforme du Service</li>
+    </ul>
+    
+    <h3>13.3 Force majeure</h3>
+    <p>Aucune partie ne sera responsable de l'inexécution de ses obligations en cas de force majeure au sens de l'article 1218 du Code civil.</p>
+
+    <h2>Article 14 — Résiliation</h2>
+    
+    <h3>14.1 Résiliation pour convenance</h3>
+    <p>Chaque partie peut résilier le Contrat à son échéance en respectant un préavis de 3 mois.</p>
+    
+    <h3>14.2 Résiliation pour faute</h3>
+    <p>En cas de manquement grave d'une partie à ses obligations, l'autre partie pourra résilier le Contrat de plein droit 30 jours après mise en demeure restée sans effet.</p>
+    
+    <h3>14.3 Effets de la résiliation</h3>
+    <p>À la résiliation du Contrat :</p>
+    <ul>
+      <li>L'accès au Service sera désactivé</li>
+      <li>Le Client dispose de 30 jours pour exporter ses données</li>
+      <li>Les données seront supprimées après ce délai, sauf obligation légale contraire</li>
+      <li>Aucun remboursement au prorata n'est dû pour la période restante</li>
+    </ul>
+
+    <h2>Article 15 — Confidentialité</h2>
+    
+    <p>Chaque partie s'engage à maintenir confidentielles les informations de nature technique, commerciale ou financière échangées dans le cadre du Contrat, pendant sa durée et pendant 3 ans après sa cessation.</p>
+
+    <h2>Article 16 — Références commerciales</h2>
+    
+    <p>Sauf opposition expresse du Client, le Prestataire est autorisé à mentionner le nom et le logo du Client dans ses références commerciales et sur son site web.</p>
+
+    <h2>Article 17 — Droit applicable et litiges</h2>
+    
+    <p>Le Contrat est régi par le droit français.</p>
+    
+    <p>En cas de différend, les parties s'engagent à rechercher une solution amiable pendant 30 jours. À défaut, le litige sera soumis aux tribunaux administratifs compétents ou, pour les litiges de droit privé, aux tribunaux de <span class="placeholder">[VILLE]</span>.</p>
+
+    <h2>Article 18 — Dispositions diverses</h2>
+    
+    <p>La nullité d'une clause n'affecte pas la validité des autres clauses.</p>
+    
+    <p>Les présentes CGV prévalent sur tout autre document, sauf dispositions contraires expressément acceptées par le Prestataire.</p>
+    
+    <p>Toute modification du Contrat doit faire l'objet d'un avenant signé par les deux parties.</p>
+
+    <h2>Article 19 — Contact</h2>
+    
+    <p>Pour toute question relative aux présentes CGV ou pour passer commande :</p>
+    <p>
+      Email : <span class="placeholder">[EMAIL_COMMERCIAL]</span><br>
+      Téléphone : <span class="placeholder">[TELEPHONE]</span><br>
+      Courrier : <span class="placeholder">[ADRESSE_COMPLETE]</span>
+    </p>
+
+  </div>
+
+  <footer>
+    <p>© 2025 RETEX360 — <a href="/mentions-legales">Mentions légales</a> · <a href="/cgu">CGU</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a></p>
+  </footer>
+
+</body>
+</html>

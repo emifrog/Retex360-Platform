@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Politique de Confidentialité — RETEX360</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --red-600: #dc2626;
+      --red-700: #b91c1c;
+      --slate-50: #f8fafc;
+      --slate-100: #f1f5f9;
+      --slate-200: #e2e8f0;
+      --slate-300: #cbd5e1;
+      --slate-400: #94a3b8;
+      --slate-500: #64748b;
+      --slate-600: #475569;
+      --slate-700: #334155;
+      --slate-800: #1e293b;
+      --slate-900: #0f172a;
+      --slate-950: #020617;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      background: var(--slate-950);
+      color: var(--slate-300);
+      line-height: 1.7;
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding: 1rem 2rem;
+      background: rgba(2, 6, 23, 0.9);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: white;
+      text-decoration: none;
+    }
+
+    .logo span { color: var(--red-600); }
+
+    .back-link {
+      color: var(--slate-400);
+      text-decoration: none;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover { color: white; }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 8rem 2rem 4rem;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: white;
+      margin-bottom: 0.5rem;
+    }
+
+    .last-update {
+      color: var(--slate-500);
+      font-size: 0.9rem;
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: white;
+      margin-top: 2.5rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid var(--slate-800);
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--slate-200);
+      margin-top: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    p { margin-bottom: 1rem; }
+
+    ul, ol {
+      margin-bottom: 1rem;
+      padding-left: 1.5rem;
+    }
+
+    li { margin-bottom: 0.5rem; }
+
+    a { color: var(--red-600); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .highlight-box {
+      background: rgba(220, 38, 38, 0.1);
+      border: 1px solid rgba(220, 38, 38, 0.2);
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+    }
+
+    .highlight-box p { margin: 0; color: var(--slate-200); }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9rem;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 0.75rem 1rem;
+      text-align: left;
+      border-bottom: 1px solid var(--slate-800);
+    }
+
+    .data-table th {
+      background: var(--slate-900);
+      color: var(--slate-200);
+      font-weight: 600;
+    }
+
+    .data-table td {
+      color: var(--slate-400);
+    }
+
+    .placeholder {
+      background: var(--slate-800);
+      color: var(--red-600);
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: monospace;
+      font-size: 0.85rem;
+    }
+
+    .rights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    .right-card {
+      background: var(--slate-900);
+      border: 1px solid var(--slate-800);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .right-card h4 {
+      color: white;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .right-card p {
+      color: var(--slate-400);
+      font-size: 0.85rem;
+      margin: 0;
+    }
+
+    footer {
+      border-top: 1px solid var(--slate-800);
+      padding: 2rem;
+      text-align: center;
+      color: var(--slate-600);
+      font-size: 0.85rem;
+      margin-top: 4rem;
+    }
+
+    footer a { color: var(--slate-500); }
+
+    @media (max-width: 640px) {
+      h1 { font-size: 2rem; }
+      .data-table { font-size: 0.8rem; }
+      .data-table th, .data-table td { padding: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <a href="/" class="logo">RETEX<span>360</span></a>
+      <a href="/" class="back-link">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" /></svg>
+        Retour à l'accueil
+      </a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Politique de Confidentialité</h1>
+    <p class="last-update">Dernière mise à jour : Février 2025</p>
+
+    <div class="highlight-box">
+      <p><strong>En résumé :</strong> Nous collectons uniquement les données nécessaires au fonctionnement du service. Vos données sont hébergées en Union Européenne et ne sont jamais vendues à des tiers.</p>
+    </div>
+
+    <h2>1. Responsable du traitement</h2>
+    
+    <p>Le responsable du traitement des données personnelles est :</p>
+    <p>
+      <span class="placeholder">[NOM_ENTREPRISE]</span><br>
+      <span class="placeholder">[ADRESSE_COMPLETE]</span><br>
+      Email : <span class="placeholder">[EMAIL_DPO]</span>
+    </p>
+
+    <h2>2. Données collectées</h2>
+    
+    <p>Dans le cadre de l'utilisation de RETEX360, nous collectons les catégories de données suivantes :</p>
+
+    <h3>2.1 Données d'identification</h3>
+    <ul>
+      <li>Nom et prénom</li>
+      <li>Adresse email professionnelle</li>
+      <li>Grade (optionnel)</li>
+      <li>SDIS de rattachement</li>
+      <li>Photo de profil (optionnel)</li>
+    </ul>
+
+    <h3>2.2 Données de connexion</h3>
+    <ul>
+      <li>Adresse IP</li>
+      <li>Date et heure de connexion</li>
+      <li>Type de navigateur et système d'exploitation</li>
+    </ul>
+
+    <h3>2.3 Données de contenu</h3>
+    <ul>
+      <li>Retours d'expérience (RETEX) créés</li>
+      <li>Commentaires et contributions</li>
+      <li>Documents et pièces jointes uploadés</li>
+      <li>Favoris et préférences</li>
+    </ul>
+
+    <h3>2.4 Données agrégées dans les RETEX</h3>
+    <p>Les RETEX peuvent contenir des données agrégées et anonymisées relatives aux interventions :</p>
+    <ul>
+      <li>Bilan humain (nombre de victimes par catégorie UA/UR/DCD)</li>
+      <li>Moyens engagés (nombre de véhicules, effectifs)</li>
+      <li>Durée d'intervention</li>
+    </ul>
+    
+    <div class="highlight-box">
+      <p><strong>Important :</strong> Ces données sont des statistiques agrégées et anonymisées. Aucune donnée de santé à caractère personnel (nom des victimes, dossiers médicaux individuels) n'est collectée ni stockée.</p>
+    </div>
+
+    <h2>3. Finalités et bases légales</h2>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Finalité</th>
+          <th>Base légale</th>
+          <th>Durée de conservation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Création et gestion du compte utilisateur</td>
+          <td>Exécution du contrat</td>
+          <td>Durée du compte + 1 an</td>
+        </tr>
+        <tr>
+          <td>Fourniture du service RETEX360</td>
+          <td>Exécution du contrat</td>
+          <td>Durée de l'abonnement</td>
+        </tr>
+        <tr>
+          <td>Stockage des RETEX et documents</td>
+          <td>Exécution du contrat</td>
+          <td>Durée de l'abonnement + archivage légal</td>
+        </tr>
+        <tr>
+          <td>Notifications et communications service</td>
+          <td>Intérêt légitime</td>
+          <td>Durée du compte</td>
+        </tr>
+        <tr>
+          <td>Sécurité et prévention des fraudes</td>
+          <td>Intérêt légitime</td>
+          <td>1 an</td>
+        </tr>
+        <tr>
+          <td>Amélioration du service (analytics)</td>
+          <td>Intérêt légitime</td>
+          <td>26 mois max</td>
+        </tr>
+        <tr>
+          <td>Respect des obligations légales</td>
+          <td>Obligation légale</td>
+          <td>Selon obligation applicable</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Destinataires des données</h2>
+    
+    <p>Vos données personnelles peuvent être communiquées aux destinataires suivants :</p>
+
+    <h3>4.1 Accès internes</h3>
+    <ul>
+      <li>Administrateurs de votre SDIS (gestion des utilisateurs)</li>
+      <li>Validateurs (workflow de validation des RETEX)</li>
+      <li>Autres utilisateurs de votre SDIS (selon les paramètres de visibilité)</li>
+      <li>Utilisateurs d'autres SDIS (pour les RETEX partagés en mode "inter-SDIS")</li>
+    </ul>
+
+    <h3>4.2 Sous-traitants techniques</h3>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Sous-traitant</th>
+          <th>Service</th>
+          <th>Localisation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Supabase Inc.</td>
+          <td>Base de données, authentification, stockage</td>
+          <td>UE (AWS Frankfurt/Ireland)</td>
+        </tr>
+        <tr>
+          <td>Vercel Inc.</td>
+          <td>Hébergement frontend</td>
+          <td>UE (Edge Network)</td>
+        </tr>
+        <tr>
+          <td>OpenAI</td>
+          <td>Recherche sémantique (embeddings)</td>
+          <td>USA (avec DPA)</td>
+        </tr>
+        <tr>
+          <td>Sentry</td>
+          <td>Monitoring et gestion des erreurs</td>
+          <td>UE</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Tous nos sous-traitants sont liés par des clauses contractuelles conformes au RGPD (Data Processing Agreement).</p>
+
+    <h3>4.3 Transferts hors UE</h3>
+    <p>Certains de nos sous-traitants (OpenAI) sont situés aux États-Unis. Ces transferts sont encadrés par :</p>
+    <ul>
+      <li>Le Data Privacy Framework (DPF) UE-USA</li>
+      <li>Des clauses contractuelles types de la Commission Européenne</li>
+    </ul>
+
+    <h2>5. Vos droits</h2>
+    
+    <p>Conformément au RGPD, vous disposez des droits suivants :</p>
+
+    <div class="rights-grid">
+      <div class="right-card">
+        <h4>Droit d'accès</h4>
+        <p>Obtenir une copie de vos données personnelles</p>
+      </div>
+      <div class="right-card">
+        <h4>Droit de rectification</h4>
+        <p>Corriger vos données inexactes ou incomplètes</p>
+      </div>
+      <div class="right-card">
+        <h4>Droit à l'effacement</h4>
+        <p>Demander la suppression de vos données</p>
+      </div>
+      <div class="right-card">
+        <h4>Droit à la portabilité</h4>
+        <p>Recevoir vos données dans un format structuré</p>
+      </div>
+      <div class="right-card">
+        <h4>Droit d'opposition</h4>
+        <p>Vous opposer au traitement de vos données</p>
+      </div>
+      <div class="right-card">
+        <h4>Droit à la limitation</h4>
+        <p>Limiter le traitement de vos données</p>
+      </div>
+    </div>
+
+    <p>Pour exercer ces droits, contactez-nous à : <span class="placeholder">[EMAIL_DPO]</span></p>
+    
+    <p>Nous répondrons à votre demande dans un délai d'un mois. Ce délai peut être prolongé de deux mois en cas de demande complexe.</p>
+
+    <p>Vous disposez également du droit d'introduire une réclamation auprès de la CNIL :</p>
+    <p>
+      Commission Nationale de l'Informatique et des Libertés<br>
+      3 Place de Fontenoy - TSA 80715 - 75334 Paris Cedex 07<br>
+      <a href="https://www.cnil.fr" target="_blank">www.cnil.fr</a>
+    </p>
+
+    <h2>6. Sécurité des données</h2>
+    
+    <p>Nous mettons en œuvre les mesures techniques et organisationnelles appropriées pour protéger vos données :</p>
+    
+    <ul>
+      <li><strong>Chiffrement :</strong> Toutes les communications sont chiffrées via HTTPS/TLS 1.3</li>
+      <li><strong>Authentification :</strong> Mots de passe hashés avec algorithme bcrypt</li>
+      <li><strong>Contrôle d'accès :</strong> Row Level Security (RLS) au niveau base de données</li>
+      <li><strong>Sauvegardes :</strong> Backups automatiques quotidiens chiffrés</li>
+      <li><strong>Monitoring :</strong> Surveillance continue des accès et alertes en cas d'anomalie</li>
+      <li><strong>Mises à jour :</strong> Application régulière des correctifs de sécurité</li>
+    </ul>
+
+    <h2>7. Cookies</h2>
+    
+    <p>RETEX360 utilise uniquement des cookies strictement nécessaires au fonctionnement du service :</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Cookie</th>
+          <th>Finalité</th>
+          <th>Durée</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>sb-*-auth-token</td>
+          <td>Authentification utilisateur (Supabase)</td>
+          <td>Session / 7 jours</td>
+        </tr>
+        <tr>
+          <td>theme</td>
+          <td>Préférence thème clair/sombre</td>
+          <td>1 an</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Ces cookies ne nécessitent pas votre consentement car ils sont indispensables au fonctionnement du service. Aucun cookie publicitaire ou de tracking n'est utilisé.</p>
+
+    <h2>8. Données des mineurs</h2>
+    
+    <p>RETEX360 est un service professionnel destiné aux agents des Services Départementaux d'Incendie et de Secours. Nous ne collectons pas sciemment de données concernant des mineurs de moins de 18 ans.</p>
+
+    <h2>9. Modifications de la politique</h2>
+    
+    <p>Nous pouvons modifier cette politique de confidentialité à tout moment. En cas de modification substantielle, nous vous en informerons par email ou via une notification dans l'application au moins 30 jours avant l'entrée en vigueur des modifications.</p>
+    
+    <p>La date de dernière mise à jour est indiquée en haut de ce document.</p>
+
+    <h2>10. Contact</h2>
+    
+    <p>Pour toute question concernant cette politique de confidentialité ou le traitement de vos données personnelles :</p>
+    
+    <p>
+      Email : <span class="placeholder">[EMAIL_DPO]</span><br>
+      Courrier : <span class="placeholder">[ADRESSE_COMPLETE]</span>
+    </p>
+
+  </div>
+
+  <footer>
+    <p>© 2025 RETEX360 — <a href="/mentions-legales">Mentions légales</a> · <a href="/cgu">CGU</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/cgv">CGV</a></p>
+  </footer>
+
+</body>
+</html>
