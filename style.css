@@ -63,6 +63,19 @@
       color: white;
     }
 
+    .logo a {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .logo img {
+      height: 32px;
+      width: auto;
+    }
+
     .logo span {
       color: var(--red-600);
     }
